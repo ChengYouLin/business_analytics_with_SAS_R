@@ -1,5 +1,4 @@
-# Business Analytics with SAS/R 
-## 1131 商業分析：SAS / R應用
+# 1131 商業分析：SAS / R應用
 
 主要使用R進行數據分析和視覺化計算，運用學到的技能來分析實際商業數據。
 
